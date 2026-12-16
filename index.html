@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¡Hablemos! — Испанский с нуля до B1</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23e4572e'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EÑ%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e4572e">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=JSON.parse(localStorage.getItem('espanol_course_v1')||'{}').theme;if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');}catch(e){}</script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="logo">Ñ</div><div>¡Hablemos!<small>Испанский A0 → B1</small></div></div>
+    <nav class="nav" id="nav">
+      <a href="#/dashboard" data-r="dashboard"><span class="ic">🏠</span>Dashboard</a>
+      <a href="#/learn" data-r="learn"><span class="ic">🎓</span>My Learning</a>
+      <a href="#/vocab" data-r="vocab"><span class="ic">📚</span>Vocabulary</a>
+      <a href="#/grammar" data-r="grammar"><span class="ic">🧩</span>Grammar</a>
+      <a href="#/listening" data-r="listening"><span class="ic">🎧</span>Listening</a>
+      <a href="#/speaking" data-r="speaking"><span class="ic">🎙️</span>Speaking</a>
+      <a href="#/tests" data-r="tests"><span class="ic">📝</span>Tests &amp; Exams</a>
+      <a href="#/progress" data-r="progress"><span class="ic">📈</span>My Progress</a>
+      <a href="#/revision" data-r="revision"><span class="ic">🔁</span>Revision</a>
+    </nav>
+    <div class="side-foot">
+      <div id="sideLevel"></div>
+      <button class="btn sm" id="themeBtn" type="button">🌓 Тема</button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+  <div style="flex:1;min-width:0">
+    <header class="topbar"><button class="icon-btn" id="menuBtn" type="button" aria-label="Меню">☰</button><div class="title" id="topTitle">¡Hablemos!</div><button class="icon-btn" id="themeBtn2" type="button" aria-label="Тема">🌓</button></header>
+    <main class="main" id="view"></main>
+  </div>
+</div>
+<noscript><p style="padding:20px">Для работы курса включите JavaScript.</p></noscript>
+<script src="js/data/core.js"></script>
+<script src="js/data/level0.js"></script>
+<script src="js/data/a1a.js"></script>
+<script src="js/data/a1b.js"></script>
+<script src="js/data/a2a.js"></script>
+<script src="js/data/a2b.js"></script>
+<script src="js/data/b1a.js"></script>
+<script src="js/data/b1b.js"></script>
+<script src="js/data/exams.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/pages.js"></script>
+<script>if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) navigator.serviceWorker.register('sw.js').catch(function () { });</script>
+</body>
+</html>
